@@ -2,157 +2,82 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Moment Lens — サポート</title>
-<meta name="description" content="Moment Lens（写真にかざすと動画が動き出すARアプリ）のサポートページ。よくある質問と問い合わせ先。">
-<style>
-  :root {
-    --paper:#FCFCFB; --ink:#16181C; --sub:#585E66;
-    --line:#E3E2DE; --blue:#2A4FA2; --amber:#D9962E;
-  }
-  * { box-sizing:border-box; }
-  html { background:var(--paper); }
-  body { margin:0; color:var(--ink); line-height:1.9; font-size:15.5px;
-    font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif; }
-  .wrap { max-width:660px; margin:0 auto; padding:56px 24px 100px; }
-  a { color:var(--blue); text-underline-offset:3px; }
-  a:focus-visible { outline:2px solid var(--blue); outline-offset:3px; border-radius:1px; }
-
-  /* ---- 上部: 名前と航法 ---- */
-  .masthead { display:flex; justify-content:space-between; align-items:baseline; margin-bottom:64px; }
-  .masthead .name { font-weight:700; font-size:15.5px;
-    letter-spacing:.03em; color:var(--ink); text-decoration:none; }
-  .masthead nav a { font-size:13.5px; margin-left:22px; color:var(--sub); text-decoration:none; }
-  .masthead nav a[aria-current] { color:var(--ink); border-bottom:1px solid var(--ink); padding-bottom:2px; }
-  .masthead nav a:hover { color:var(--ink); }
-
-  .intro h1 { font-size:clamp(28px,5vw,38px); line-height:1.35; margin:0; }
-  .intro p { margin:16px 0 24px; }
-  .sample { margin:0; }
-  .sample img { display:block; width:100%; height:auto; border-radius:4px; }
-  .sample figcaption { margin-top:8px; font-size:14px; color:var(--sub); }
-  .sample-link { display:inline-block; margin:8px 0; font-weight:600; }
-  .guide-links { display:flex; gap:8px 24px; flex-wrap:wrap; }
-  /* ---- 本文 ---- */
-  h2 { font-weight:700; font-size:17px;
-    letter-spacing:.03em; margin:72px 0 20px; }
-  p, li { color:#2E3238; }
-  ol { padding-left:1.4em; }
-  ol li { padding-left:.3em; margin:6px 0; }
-  .about p { margin:14px 0; }
-
-  /* FAQ: 箱ではなく罫と書体で区切る */
-  dl { margin:0; }
-  dt { font-weight:600; font-size:15.5px;
-    letter-spacing:.01em; padding-top:26px; }
-  dd { margin:10px 0 26px; border-bottom:1px solid var(--line); padding-bottom:26px; }
-  dd:last-of-type { border-bottom:0; padding-bottom:0; }
-  dd p { margin:0 0 8px; } dd p:last-child { margin-bottom:0; }
-  dd ul { margin:0; padding-left:1.3em; }
-  dd li { margin:5px 0; }
-  code { font-family:ui-monospace,Menlo,monospace; font-size:.92em; background:#F1F1EE;
-    padding:1px 5px; border-radius:3px; }
-
-  /* 連絡先: プリント写真の裏面（メモ書き） */
-  .contact { border-top:1px solid var(--ink); padding-top:26px; margin-top:72px; }
-  .contact .addr { font-weight:600; font-size:17px; letter-spacing:.01em; }
-  .contact .hint { font-size:13.5px; color:var(--sub); margin-top:10px; }
-
-  footer { margin-top:96px; font-size:13px; color:var(--sub);
-    display:flex; justify-content:space-between; align-items:baseline; }
-  footer .ds { font-family:ui-monospace,Menlo,monospace; letter-spacing:.14em;
-    color:var(--amber); transform:skewX(-4deg); }
-  @media (max-width:480px) {
-    .wrap { padding-top:40px; }
-    .masthead { margin-bottom:44px; }
-
-  }
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Moment Lens サポート</title>
+<meta name="description" content="Moment Lens（写真にかざすと動画が動き出すiPhoneアプリ）の使い方、よくある質問、お問い合わせ先。">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151114" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="./images/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./style.css">
 </head>
 <body>
-<div class="wrap">
-
-<header class="masthead">
-  <a class="name" href="./">Moment Lens</a>
-  <nav>
-    <a href="./" aria-current="page">サポート</a>
-    <a href="./privacy.html">プライバシー</a>
-  </nav>
+<header class="top in">
+  <a class="name" href="./"><img src="./images/icon.svg" alt="" width="32" height="32">Moment Lens</a>
+  <nav aria-label="ページ"><a href="./" aria-current="page">サポート</a><a href="./privacy.html">プライバシー</a></nav>
 </header>
-
 <main>
-<section class="intro">
-  <h1>Moment Lens サポート</h1>
-  <p>写真にiPhoneをかざすと、その上で動画が動き出します。まずは、アプリに入っている「そらとぶフリスビー」で試してみてください。</p>
-  <figure class="sample">
-    <a href="./review/target.jpg"><img src="./review/target.jpg" width="1280" height="720" alt="見本画像を開く：芝生の上で黄色いフリスビーを追いかける犬"></a>
-    <figcaption>ARで読み取る見本写真です。別の画面に表示するか、紙に印刷して使えます。</figcaption>
-  </figure>
-  <a class="sample-link" href="./review/target.jpg">見本写真を原寸で開く</a>
-</section>
-
-<h2>招待を受け取った方へ</h2>
-<p>iPhoneで届いた招待リンクを開きます。初めての方はAppleの「TestFlight」をインストールしてから、もう一度リンクを開いてください。「TestFlightで表示」→「承諾」→「インストール」と進むと、Moment Lensを開けます。</p>
-
-<h2>犬のサンプルを試す</h2>
-<ol>
-  <li><strong>iPhoneだけで見比べる。</strong> 初回の案内画面で「写真」と「動画」を切り替えると、写真の続きで犬がフリスビーをキャッチする様子を見られます。</li>
-  <li><strong>見本を用意する。</strong> このページの見本写真をPCやタブレットで開くか、紙に印刷します。犬のサンプルはアプリに登録済みです。</li>
-  <li><strong>カメラをかざす。</strong> 初回の案内を閉じ、Moment Lensの「カメラ」を開きます。カメラの使用を許可し、見本写真全体が入るように写すと、写真の上で動画が再生されます。</li>
-</ol>
-<p class="guide-links"><a href="./images/01-moment-lens.jpg">紹介カードを見る</a><a href="./images/02-how-to-test.jpg">画像で試し方を見る</a></p>
-
-<h2>自分の写真と動画を登録する</h2>
-<ol>
-  <li>写真と動画を選んで登録し、実物の横幅（L判・A4など）を指定します。</li>
-  <li>ARカメラを開き、登録した写真の実物にカメラを向けます。</li>
-  <li>写真の上で動画が再生されます。</li>
-</ol>
-
-<h2>よくある質問</h2>
-<dl>
-  <dt>写真を認識してくれません</dt>
-  <dd>
-    <ul>
-      <li>明るい場所で、写真全体が画面に入るように写してください。</li>
-      <li>照明や窓の反射が強く映り込んでいると認識しづらくなります。角度を少し変えてみてください。</li>
-      <li>登録時に指定した「実物の横幅」が実際の写真と大きく違うと、動画の大きさがずれます。設定を見直してください。</li>
-      <li>模様が少ない写真（一面の空、真っ白な背景など）は、仕組み上どうしても認識が苦手です。</li>
-    </ul>
-  </dd>
-
-  <dt>動画の大きさや向きが写真と合いません</dt>
-  <dd><p>アイテムの編集画面から「実物の横幅」と表示方法（写真いっぱいに広げる／全体を収める）を変更できます。</p></dd>
-
-  <dt>共有ファイル（.livingphoto）が開けません</dt>
-  <dd>
-    <ul>
-      <li>送信側より古いバージョンのアプリでは開けないことがあります。TestFlight版をお使いの場合は、TestFlightで更新できるか確認してください。</li>
-      <li>転送の途中でファイルが壊れている場合があります。もう一度送ってもらってください。</li>
-    </ul>
-  </dd>
-
-  <dt>機種変更したらデータが消えました</dt>
-  <dd><p>登録した作品は端末内に保存されており、クラウドへの自動バックアップや同期は行っていません。
-  移行したいアイテムは、共有機能で <code>.livingphoto</code> ファイルとして書き出すか、リンクで共有してから新しい端末で受け取ってください。</p></dd>
-
-  <dt>対応端末を教えてください</dt>
-  <dd><p>iOS 18以降を搭載し、ARKitの画像認識に対応したiPhoneで使えます。</p></dd>
-</dl>
-
-<section class="contact">
-  <h2 style="margin-top:0">お問い合わせ</h2>
-  <p class="addr"><a href="mailto:kitsupport.apps@gmail.com">kitsupport.apps@gmail.com</a></p>
-  <p class="hint">不具合の報告には、iPhoneの機種名・iOSのバージョン・どの操作で起きたかを添えていただけると調査が早くなります。</p>
-</section>
-
-</main>
-
-<footer>
-  <span>Moment Lens © 2026 ／ <a href="./privacy.html">プライバシーポリシー</a></span>
-  <span class="ds" aria-hidden="true">'26 11 06</span>
-</footer>
-
+<div class="hero">
+  <h1>写真が、<br>動き出す。</h1>
+  <img src="./images/ghost-carry.svg" alt="" width="235" height="205">
 </div>
+<div class="in">
+<p class="say">見本の写真で、試してみてね。</p>
+
+<section id="sample">
+<div class="sample">
+  <a class="print" href="./review/birthday.jpg"><img src="./review/birthday.jpg" width="1664" height="936" alt="見本の写真を開く。誕生日ケーキのろうそくを吹き消そうとしている子ども"></a>
+  <div>
+    <h2>見本で試す</h2>
+    <p>「4さいのたんじょうび」は、アプリに最初から入っている作品です。</p>
+    <a class="btn" href="./review/birthday.jpg">見本の写真を開く</a>
+    <p class="note">写真と動画は AI で作ったものです。写っているのは実在の人ではありません。</p>
+  </div>
+</div>
+<ol class="steps" style="margin-top:44px">
+  <li><strong>見本の写真を用意する</strong>パソコンやタブレットの画面に出すか、紙に印刷します。アプリの「設定」にある「見本の写真を印刷・送る」からも出せます。</li>
+  <li><strong>アプリの「カメラ」を開く</strong>はじめて使うときは、カメラの使用を許可します。</li>
+  <li><strong>写真にかざす</strong>写真全体が画面に入るように写すと、その上で動画が流れます。</li>
+</ol>
+</section>
+
+<section id="make">
+<h2>自分の作品を作る</h2>
+<ol class="steps">
+  <li><strong>写真と動画をえらぶ</strong>動画が1本あれば、「動画から作る」で写真にする瞬間を切り出せます。</li>
+  <li><strong>写真の大きさを決める</strong>印刷した写真の横幅に合わせます。</li>
+  <li><strong>印刷した写真にかざす</strong>写真の上で、えらんだ動画が流れます。</li>
+</ol>
+</section>
+
+<section id="invited">
+<h2>招待を受け取った方へ</h2>
+<p>iPhoneで招待リンクを開きます。はじめての方は、Appleの「TestFlight」をインストールしてから、もう一度リンクを開いてください。「TestFlightで表示」「承諾」「インストール」の順に進むと、Moment Lensを開けます。</p>
+</section>
+
+<section id="faq">
+<h2>よくある質問</h2>
+<details><summary>写真にかざしても動きません</summary><div><ul>
+  <li>明るい場所で、写真全体が画面に入るように写してください。</li>
+  <li>照明や窓が写真に映り込むと、動きにくくなります。角度を少し変えてみてください。</li>
+  <li>空や白い壁だけのような、模様の少ない写真は苦手です。</li>
+</ul></div></details>
+<details><summary>動画の大きさや位置が写真と合いません</summary><div><p>作品の編集画面で「実物サイズ」の横幅を、印刷した写真に合わせてください。位置は「位置とサイズを調整」で直せます。</p></div></details>
+<details><summary>前の見本（犬とフリスビー）が動かなくなりました</summary><div><p>ビルド8から、見本が「4さいのたんじょうび」に変わりました。このページの見本の写真で試してください。ご自身で作った作品は変わりません。</p></div></details>
+<details><summary>共有ファイル（.livingphoto）が開けません</summary><div><ul>
+  <li>アプリが古いと開けないことがあります。TestFlightで更新できるか確認してください。</li>
+  <li>送る途中でファイルが壊れることがあります。もう一度送ってもらってください。</li>
+</ul></div></details>
+<details><summary>機種変更をすると、作品はどうなりますか</summary><div><p>作品はiPhoneの中に保存されています。自動のバックアップや同期はありません。新しいiPhoneに移すときは、前のiPhoneで作品をファイルかリンクで共有し、新しいiPhoneで受け取ってください。</p></div></details>
+<details><summary>どのiPhoneで使えますか</summary><div><p>iOS 18以降で、ARに対応したiPhoneで使えます。</p></div></details>
+</section>
+
+<section class="contact" id="contact">
+<h2>お問い合わせ</h2>
+<p class="mail"><a href="mailto:kitsupport.apps@gmail.com">kitsupport.apps@gmail.com</a></p>
+<p class="note">不具合のときは、iPhoneの機種名、iOSのバージョン、どの操作で起きたかを書いていただけると、早く調べられます。</p>
+</section>
+</div>
+</main>
+<footer class="in"><span>Moment Lens © 2026</span><a href="./privacy.html">プライバシーポリシー</a></footer>
 </body>
 </html>
